@@ -4,6 +4,8 @@ Product designer who ships. Industrial design first, MHCI+D at UW, Seattle now (
 
 Design side: **[malikzhang.com](https://www.malikzhang.com)**. Builder side: you're looking at it.
 
+Elsewhere: [Product Hunt](https://www.producthunt.com/@malik_z) · [LinkedIn](https://www.linkedin.com/in/malik-zhang) · [X](https://x.com/MalikZ1942)
+
 ---
 
 ## 🎨 Design: the main quest
@@ -12,15 +14,15 @@ Design side: **[malikzhang.com](https://www.malikzhang.com)**. Builder side: you
 
 **FigBuild 2026, 1st place** · Won with NeuraLyfe. We take those.
 
-**Before software** · I designed physical things: an [emotion-sensing paintbrush](https://www.malikzhang.com/project/moodmuse) that lets autistic children say how they feel without saying anything, an [underwater drone](https://www.malikzhang.com/project/ranger) that recovers abandoned fishing nets without putting a diver in the water, and [robots](https://www.malikzhang.com/project/zeat) that collect trash and clean floors after big events, because someone has to and it doesn't have to be a person.
+**Before software** · I designed physical things: an [emotion-sensing paintbrush](https://www.malikzhang.com/work/moodmuse) that lets autistic children say how they feel without saying anything, an [underwater drone](https://www.malikzhang.com/work/ranger) that recovers abandoned fishing nets without putting a diver in the water, and [robots](https://www.malikzhang.com/work/zeat) that collect trash and clean floors after big events, because someone has to and it doesn't have to be a person.
 
 ## 📱 The receipts (apps I've shipped)
 
 **[Locant](https://locant.malikzhang.com)** · Point, don't describe. A free Mac app for people who build software with AI coding assistants like Claude Code, Cursor, or Codex. When a button or screen looks wrong, you usually describe it in words or paste a screenshot and hope the assistant guesses the right part of the code. With Locant you press a hotkey, point at the thing you mean (in a Mac app, an iPhone app in the Simulator, or a web page), and type what should change. The assistant gets that exact element: its name in the code, down to the source file and line, and for web pages the React component. In a blind test it edited the wrong copy of the code 0 times in 20 runs, against 14 in 20 with a screenshot, in about half the time and half the cost. Connects to the assistants in one click, open source, and your captures stay on your Mac. → [Repo](https://github.com/Malik1942/locant) · [Download](https://github.com/Malik1942/locant/releases/latest/download/Locant.dmg) · [Product Hunt](https://www.producthunt.com/posts/locant)
 
-**[Moti: Plan](https://apps.apple.com/us/app/moti-plan/id6770705491)** · An AI-native planner: feed it chaos, get back a living, timeline-aware plan. Designed and shipped solo in two weeks, with Claude and Codex on the build; SLM + LLM under the hood. → [App Store](https://apps.apple.com/us/app/moti-plan/id6770705491) · [Case study](https://www.malikzhang.com/project/moti)
+**[Moti: Plan](https://apps.apple.com/us/app/moti-plan/id6770705491)** · An AI-native planner: feed it chaos, get back a living, timeline-aware plan. Designed and shipped solo in two weeks, with Claude and Codex on the build; SLM + LLM under the hood. → [App Store](https://apps.apple.com/us/app/moti-plan/id6770705491) · [Case study](https://www.malikzhang.com/work/moti)
 
-**[Oryne](https://apps.apple.com/us/app/oryne/id6778995892)** · Catch a thought by voice or text before it ghosts you, from your iPhone, iPad, Apple Watch, or a widget. On-device intelligence titles your Whispers, drifts related ones together into currents, brings old ones back when they matter again, and answers questions from your own notes. Everything syncs through your own private iCloud. Cloud AI exists now, but it stays off until you turn it on: privacy is the default, not a setting. Your 3am thoughts stay yours. → [App Store](https://apps.apple.com/us/app/oryne/id6778995892) · [Case study](https://www.malikzhang.com/project/oryne)
+**[Oryne](https://apps.apple.com/us/app/oryne/id6778995892)** · Catch a thought by voice or text before it ghosts you, from your iPhone, iPad, Apple Watch, or a widget. On-device intelligence titles your Whispers, drifts related ones together into currents, brings old ones back when they matter again, and answers questions from your own notes. Everything syncs through your own private iCloud. Cloud AI exists now, but it stays off until you turn it on: privacy is the default, not a setting. Your 3am thoughts stay yours. → [App Store](https://apps.apple.com/us/app/oryne/id6778995892) · [Case study](https://www.malikzhang.com/work/oryne)
 
 **[Inkwork](https://www.malikzhang.com/inkwork)** · A styled-QR studio with a point of view. Designed, built, and shipped solo. Go press the cube. It's satisfying.
 
