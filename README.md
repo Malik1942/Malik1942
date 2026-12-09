@@ -12,7 +12,7 @@ Elsewhere: [Product Hunt](https://www.producthunt.com/@malik_z) · [LinkedIn](ht
 
 **[Portfolio](https://www.malikzhang.com)** · Product design and industrial design case studies, plus a few things you can poke.
 
-**FigBuild 2026, 1st place** · Won with NeuraLyfe. We take those.
+**FigBuild 2026, 1st place of 690 teams** · NeuraLyfe, a helmet sensor add-on and sideline app that flags players at risk of brain injury. [Devpost](https://devpost.com/software/neuralyfe) · [Case study](https://www.malikzhang.com/work/neuralyfe) · [Video](https://www.youtube.com/watch?v=yO55s9Qtra8)
 
 **Before software** · I designed physical things: an [emotion-sensing paintbrush](https://www.malikzhang.com/work/moodmuse) that lets autistic children say how they feel without saying anything, an [underwater drone](https://www.malikzhang.com/work/ranger) that recovers abandoned fishing nets without putting a diver in the water, and [robots](https://www.malikzhang.com/work/zeat) that collect trash and clean floors after big events, because someone has to and it doesn't have to be a person.
 
