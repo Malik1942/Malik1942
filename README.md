@@ -4,7 +4,7 @@ Product designer who ships. Industrial design first, MHCI+D at UW, Seattle now (
 
 Design side: **[malikzhang.com](https://www.malikzhang.com)**. Builder side: you're looking at it.
 
-Elsewhere: [Product Hunt](https://www.producthunt.com/@malik_z) · [LinkedIn](https://www.linkedin.com/in/malik-zhang) · [X](https://x.com/MalikZ1942)
+Elsewhere: [Product Hunt](https://www.producthunt.com/@malik_z) · [LinkedIn](https://www.linkedin.com/in/malik-zhang) · [Twitter](https://x.com/MalikZ1942)
 
 ---
 
@@ -52,4 +52,4 @@ Basketball and bouldering, home cooking (Asian flavors, recipes optional), long 
 
 ---
 
-📫 [malikzhang.com](https://www.malikzhang.com) · [LinkedIn](https://www.linkedin.com/in/malik-zhang) · [X](https://x.com/MalikZ1942) · [Medium](https://medium.com/@malikzhang19)
+📫 [malikzhang.com](https://www.malikzhang.com) · [LinkedIn](https://www.linkedin.com/in/malik-zhang) · [Twitter](https://x.com/MalikZ1942) · [Medium](https://medium.com/@malikzhang19)
